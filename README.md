@@ -157,9 +157,9 @@ But the procurement team already pays monthly invoices to 40,000 vendors we know
 The remaining gap comes from sole traders, VAT-exempt suppliers (landlords, insurers, banks), and B2B vendors that only display their VRN on issued PDF invoices.
 
 Based on typical public pricing for search APIs and proxy bandwidth, a rough cost breakdown per **1,000 attempted companies** looks like this:
-- **Search API lookups** (~1–2 queries per company at ~$1 per 1,000 queries): **~$0.0015 per company**
-- **Proxy bandwidth & selective headless browser rendering** (~1.5 MB per site at ~$4/GB, using headless browsers only on ~25% of sites): **~$0.0060 per company**
-- **Cloud compute, storage & database caching:** **~$0.0005 per company**
+- **Search API lookups** (1–2 queries per company at ~$1 per 1,000 queries): **$0.0015 per company**
+- **Proxy bandwidth & selective headless browser rendering** (1.5 MB per site at ~$4/GB, using headless browsers only on ~25% of sites): **$0.0060 per company**
+- **Cloud compute, storage & database caching:** **$0.0005 per company**
 - **HMRC official v2 API checks:** **$0.00** (free government API)
 
 That puts the rough cost at **~$0.008 per attempted company**, so $8 per 1,000 companies. This means that scanning all 2.57 million UK commercial candidates would cost **$20,560**. Our **mid-sized manufacturer** only needs to know the VRNs of their already known 40,000 suppliers, which would cost around **$320** in infrastructure, plus the paid hours of human QA reviews. However, **for Veridion as a data vendor**, spending that amount of money once to enrich the entire 2.57 million UK commercial registry would only make sense if that data could be sold to many other enterprise customers as well, to cover the costs and make profit.
